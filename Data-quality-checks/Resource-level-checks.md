@@ -6,3 +6,6 @@
 *  There exists a separate status for resources where no application of the rule can be performed
 *  All rule application results must be stored identifying data that were tested
 *  If particular rule is applied multiple times within one check then the check also stores a success rate and a number of applications
+
+# Rules
+*  [OrganizationReference.id.reference](Data-quality-checks/Resource-level-checks/OrganizationReference)
