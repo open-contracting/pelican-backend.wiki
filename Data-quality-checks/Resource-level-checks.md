@@ -7,5 +7,9 @@
 *  All rule application results must be stored identifying data that were tested
 *  If particular rule is applied multiple times within one check then the check also stores a success rate and a number of applications
 
-# Rules
-*  [OrganizationReference.id.reference](Resource-level-checks/OrganizationReference.id.reference)
+# Rules & Checks
+
+| Rule | Related checks |
+| ---- | -------------- |
+|[OrganizationReference.id.reference](Resource-level-checks/OrganizationReference.id.reference)|[SupplierReference](./Resource-level-checks/SupplierReference)<br>[BuyerReference](./Resource-level-checks/BuyerReference)<br>[TenderersReference](./Resource-level-checks/TenderersReference)<br>[PayerReference]((./Resource-level-checks/PayerReference))<br>[PayeeReference](./Resource-level-checks/PayeeReference)|
+|||
