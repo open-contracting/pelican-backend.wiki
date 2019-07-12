@@ -2,4 +2,4 @@
 
 # Checks
 *  [URL.availability](URL.availability)
-*  [tender.mainProcurementCategory](tender.mainProcurementCategory)
+*  [tender.mainProcurementCategory.distribution](tender.mainProcurementCategory.distribution)
