@@ -21,7 +21,7 @@ This check is N/A
 
 The value of this check is
 
-* (100*number of successful requests)/x
+* (100*number of successful requests)/X
 
 Metadata
 * identification of all tested URLs and resources to which particular URL belongs
