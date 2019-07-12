@@ -11,5 +11,5 @@
 
 | Rule | Related checks |
 | ---- | -------------- |
-|[OrganizationReference.id.reference](Resource-level-checks/OrganizationReference.id.reference)|[SupplierReference](./Resource-level-checks/SupplierReference)<br>[BuyerReference](./Resource-level-checks/BuyerReference)<br>[TenderersReference](./Resource-level-checks/TenderersReference)<br>[PayerReference]((./Resource-level-checks/PayerReference))<br>[PayeeReference](./Resource-level-checks/PayeeReference)|
+|[OrganizationReference.id.reference](Resource-level-checks/OrganizationReference.id.reference)|[SupplierReference](./Resource-level-checks/SupplierReference)<br>[BuyerReference](./Resource-level-checks/BuyerReference)<br>[ProcuringEntityReference](./Resource-level-checks/ProcuringEntityReference)<br>[TenderersReference](./Resource-level-checks/TenderersReference)<br>[PayerReference]((./Resource-level-checks/PayerReference))<br>[PayeeReference](./Resource-level-checks/PayeeReference)|
 |||
