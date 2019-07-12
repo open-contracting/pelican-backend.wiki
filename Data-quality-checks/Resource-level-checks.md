@@ -8,4 +8,4 @@
 *  If particular rule is applied multiple times within one check then the check also stores a success rate and a number of applications
 
 # Rules
-*  [OrganizationReference.id.reference](Data-quality-checks/Resource-level-checks/OrganizationReference.id.reference)
+*  [OrganizationReference.id.reference](Resource-level-checks/OrganizationReference.id.reference)
