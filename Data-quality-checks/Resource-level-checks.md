@@ -1,4 +1,4 @@
-# Resource level checks
+# Methodology
 *  Each check consists of 1..N applications of a particular rule
 *  Specific rule can be applied multiple times if the resource contains several fields of the same type or if some field contains array of multiple instances.
 *  The check passes if all applications of a particular rule pass
