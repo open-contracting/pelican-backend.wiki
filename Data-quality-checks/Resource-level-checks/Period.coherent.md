@@ -1,4 +1,4 @@
-This rule can be applied to any instance of type `$ref: "#/definitions/Period` from [OCDS schema](http://standard.open-contracting.org/latest/en/release-schema.json) if both fields `startDate` and `endDate` are set
+This rule can be applied on any instance of type `$ref: "#/definitions/Period` from [OCDS schema](http://standard.open-contracting.org/latest/en/release-schema.json) if it has both fields `startDate` and `endDate` set.
 
 It fails if
 
