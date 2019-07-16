@@ -15,4 +15,4 @@
 |[tender.status.coherent](Resource-level-checks/tender.status.coherent)||
 |[tender.procurementMethod.numberOfTenderers.coherent](Resource-level-checks/tender.procurementMethod.numberOfTenderers.coherent)||
 |[buyer->roles.consistent](Resource-level-checks/buyer->roles.consistent)||
-|[Period.coherent](Resource-level-checks/Period.coherent)||
+|[Period.coherent](Resource-level-checks/Period.coherent)|[Period.coherent](Resource-level-checks/PeriodCoherent)|
