@@ -7,7 +7,8 @@ If the `currency` value is not 'USD', convert the `amount` value to USD using th
 
 *  collect all contracts[i].values which has both value and currency set
 *  convert all values to USD using compiled releases `date` field
-    * if the `date` field is not present for a compiled release than those values that are not in USD are excluded from the calculation
+    * if the `date` field is not present for a compiled release then those values that are not in USD are excluded from the calculation
+    * if the `currency` is missing then such value is excluded from the calculation
 *  calculate a total amount of all contracts as sum(contract.value.amount in USD)
 *  sort values by the amount in descending order
 *  calculate a share for
