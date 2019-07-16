@@ -12,12 +12,12 @@ If the `currency` value is not 'USD', convert the `amount` value to USD using th
 *  sort values by the amount in descending order
 *  calculate a share for
     * top 1% of prices
-    * (2% - 5%> of prices 
+    * (1% - 5%> of prices 
     * (5% - 20%> of prices 
     * (20% - 50%> of prices 
     * (50% - 100%> of prices 
 *  the above mentioned percentage is related to a sequence number not to a value
-    * for example when we have 100 values and both the 5th and 6th is 100$ then the 5th goes to the interval (2% - 5%> and the 6th goes to the interval (5% - 20%>
+    * for example when we have 100 values and both the 5th and 6th is 100$ then the 5th goes to the interval (1% - 5%> and the 6th goes to the interval (5% - 20%>
 
 The check will pass if
 *  the share for top 1% of prices is less than 50% of the total amount
