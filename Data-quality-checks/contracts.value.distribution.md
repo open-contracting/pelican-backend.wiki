@@ -32,5 +32,4 @@ The value of this check is
 
 Metadata
 *  share on the total value for each interval
-*  sample of 10 OCIDs from each interval and path to a specific contract value
-    * one OCID can be in more intervals when it contains more contracts
+*  sample of 10 tender ids from each interval and path to a specific contract value
