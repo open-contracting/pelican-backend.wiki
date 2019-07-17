@@ -9,4 +9,4 @@ This check can be performed if at least one instance of `$ref: "#/definitions/Pe
 
 Otherwise, the value is undefined.
 
-Result of this check consists of the application of [Period.coherent](/datlab/ocp/dqt/wikis/Data-quality-checks/Resource-level-checks/Period.coherent) rule on all instances of `Period`
+Result of this check consists of the application of [Period.coherent](./Period.coherent) rule on all instances of `Period`
