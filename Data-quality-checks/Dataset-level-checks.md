@@ -1,6 +1,6 @@
 # Methodology
 
 # Checks
-*  [URL.availability](URL.availability)
-*  [tender.mainProcurementCategory.distribution](tender.mainProcurementCategory.distribution)
-*  [contracts.value.distribution](contracts.value.distribution)
+*  [URL.availability](./Dataset-level-checks/URL.availability)
+*  [tender.mainProcurementCategory.distribution](./Dataset-level-checks/tender.mainProcurementCategory.distribution)
+*  [contracts.value.distribution](./Dataset-level-checks/contracts.value.distribution)
