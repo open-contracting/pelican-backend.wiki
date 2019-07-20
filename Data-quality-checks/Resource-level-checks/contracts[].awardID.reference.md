@@ -2,7 +2,7 @@ This rule can be applied on any instance of type `$ref: "#/definitions/Contract"
 
 It fails if
 
-* `awardID` is not set
+* `awardID` is not set for a particular contract
 * `awards` array is not set
 * `awards` array does not contain referenced item
 * `awards` array contains multiple items with referenced `id`
