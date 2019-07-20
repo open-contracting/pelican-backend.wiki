@@ -1,6 +1,6 @@
 # Short description
 
-The sum of the top 1% of `contract.value` values is < 50% of the sum of all `contract.value` values.
+The sum of the top 1% of `contracts[i].value` values is < 50% of the sum of all `contracts[i].value` values.
 If the `currency` value is not 'USD', convert the `amount` value to USD using the exchange rate on `date`
 
 # Details
