@@ -20,6 +20,6 @@
 |[contracts[].awardID.reference](Resource-level-checks/contracts[].awardID.reference)|[contracts[].awardID.reference](./Resource-level-checks/ContractsAwardReference)|
 |[dates.coherent](Resource-level-checks/dates.coherent)|[dates.coherent](./Resource-level-checks/DatesCoherent)|
 |[tender.value.consistent](Resource-level-checks/tender.value.consistent)||
-|||
+|[contracts.value.consistent](Resource-level-checks/contracts.value.consistent)||
 |||
 |||
