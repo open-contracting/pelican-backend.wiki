@@ -18,7 +18,7 @@
 |[buyer->roles.consistent](Resource-level-checks/buyer->roles.consistent)||
 |[Period.coherent](Resource-level-checks/Period.coherent)|[Period.coherent](./Resource-level-checks/PeriodCoherent)|
 |[contracts[].awardID.reference](Resource-level-checks/contracts[].awardID.reference)|[contracts[].awardID.reference](./Resource-level-checks/ContractsAwardReference)|
-|||
+|[dates.coherent](Resource-level-checks/dates.coherent)|[dates.coherent](./Resource-level-checks/DatesCoherent)|
 |||
 |||
 |||
