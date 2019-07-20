@@ -17,7 +17,7 @@
 |[tender.numberOfTenderers.tenderers.consistent](Resource-level-checks/tender.numberOfTenderers.tenderers.consistent)||
 |[buyer->roles.consistent](Resource-level-checks/buyer->roles.consistent)||
 |[Period.coherent](Resource-level-checks/Period.coherent)|[Period.coherent](./Resource-level-checks/PeriodCoherent)|
-|[contracts[].awardID.reference](Resource-level-checks/contracts[].awardID.reference)|[contracts[].awardID.reference](Resource-level-checks/ContractsAwardReference)|
+|[contracts[].awardID.reference](Resource-level-checks/contracts[].awardID.reference)|[contracts[].awardID.reference](./Resource-level-checks/ContractsAwardReference)|
 |||
 |||
 |||
