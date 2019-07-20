@@ -1,0 +1,1 @@
+This check is calculated by application of [contracts.value.consistent](./contracts.value.consistent) rule on all distinct `contracts.awardID`
