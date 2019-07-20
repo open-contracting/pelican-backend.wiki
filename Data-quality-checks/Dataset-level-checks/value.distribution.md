@@ -4,6 +4,7 @@ This algorithm evaluates a distribution of instances of objects of type `$ref: "
 *  convert all values to USD using compiled releases `date` field
     * if the `date` field is not present for a compiled release then those values that are not in USD are excluded from the calculation
     * if the `currency` is missing then such value is excluded from the calculation
+    * if the `amount` is missing then such value is excluded from the calculation
 *  calculate a total amount of all values as sum(value.amount in USD)
 *  sort values by the amount in descending order
 *  calculate a share for
