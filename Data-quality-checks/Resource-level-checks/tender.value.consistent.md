@@ -2,6 +2,7 @@ This rule can be applied if and only if
 
 * `tender.value` is set
 * `planning.budget.amount` is set
+*  both values are positive or both values are negative
 *  both values have both `amount` and `currency` fields set
 *  both values either have the same currency or can be converted to USD using `date` field
 
