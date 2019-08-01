@@ -13,3 +13,4 @@ This check will fail if
 
 Metadata
 *  frequency of occurrence of 3 most frequent `value.amount` and `value.currency` combinations
+*  up to ten representatives (compiled releases) of all three critical combinations
