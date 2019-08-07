@@ -22,3 +22,14 @@ The check passes
 
 The check fails
 * if at least one of the two above-described rules for passage fails
+
+Metadata
+* total number of distinct `ocid` for groups of buyers that have
+  * 1 ocid
+  * 2 - 20 ocids
+  * 21 - 50 ocids
+  * 51 - 100 ocids
+  * 100+ 
+* for the same groups also 
+  * number of buyers
+  * sample of up to 100 tenders belonging to one of the group representatives 
