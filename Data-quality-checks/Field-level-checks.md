@@ -16,4 +16,5 @@
 * Check result has to identify which rule failed
 
 ## Checks
-[ocid.prefix](./Field-level-checks/ocid.format)
+[ocid.prefix](./Field-level-checks/ocid.format)  
+[non-negative](./Field-level-checks/non-negative)
