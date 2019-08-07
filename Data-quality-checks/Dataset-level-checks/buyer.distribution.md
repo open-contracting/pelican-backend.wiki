@@ -32,4 +32,4 @@ Metadata
   * 100+ 
 * for the same groups also 
   * number of buyers
-  * sample of up to 100 tenders belonging to one of the group representatives 
+  * sample of up to 100 tenders belonging to the group representatives 
