@@ -9,3 +9,4 @@
 *  [tender.value.repetition](./Dataset-level-checks/tender.value.repetition)
 *  [contracts.value.repetition](./Dataset-level-checks/contracts.value.repetition)
 *  [awards.value.repetition](./Dataset-level-checks/awards.value.repetition)
+*  [buyer.distribution](./Dataset-level-checks/buyer.distribution)
