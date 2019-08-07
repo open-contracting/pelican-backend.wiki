@@ -15,7 +15,9 @@ Otherwise, the check is N/A
   * buyer is identified by a unique combination of `buyer.identifier.id` and `buyer.identifier.scheme`
 
 The check passes
-* number of distinct `ocid` for a buyer with the highest number of distinct `ocid` is lower than `0,5 x total number of distinct ocid from a dataset`
+* number of distinct `ocid` for a buyer with the highest number of distinct `ocid` is 
+  * bigger than `0,01 x total number of distinct ocid from a dataset`
+  * lower than `0,5 x total number of distinct ocid from a dataset`
 * total count of distinct `ocid` of all buyers with only 1 `ocid` is lower than `0,5 x total number of distinct ocid from a dataset`
 
 The check fails
