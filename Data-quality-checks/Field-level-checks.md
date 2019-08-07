@@ -17,7 +17,7 @@
 
 ## Checks
 [ocid.prefix](./Field-level-checks/ocid.format)  
-[non-negative](./Field-level-checks/non-negative)
-[date-time.realistic](./Field-level-checks/date-time.realistic)
+[non-negative](./Field-level-checks/non-negative)  
+[date-time.realistic](./Field-level-checks/date-time.realistic)  
 [language.codelist](./Field-level-checks/language.codelist)
 
