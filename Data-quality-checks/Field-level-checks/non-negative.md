@@ -1,5 +1,5 @@
 This rule checks whether the value of a given field is a non-negative value.  
-This rule is applied on the following list of fields
+This rule is applied to the following list of fields
 * tender.numberOfTenderers
 * item.unit.value.amount
 * item.quantity
