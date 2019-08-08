@@ -30,6 +30,5 @@ Metadata
   * 21 - 50 ocids
   * 51 - 100 ocids
   * 100+ 
-* for the same groups also 
-  * number of buyers
-  * sample of up to 100 tenders belonging to the group representatives 
+* up to 20 tenders belonging to buyers with only one ocid
+* up to 20 tenders belonging to the buyer with the highest number of ocids
