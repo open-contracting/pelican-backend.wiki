@@ -1,0 +1,1 @@
+Result of this check consists of the application of [role.consistent](./roles.consistent) rule on tender.procuringEntity
