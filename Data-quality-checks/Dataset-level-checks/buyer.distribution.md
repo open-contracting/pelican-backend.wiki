@@ -30,5 +30,5 @@ Metadata
   * 21 - 50 ocids
   * 51 - 100 ocids
   * 100+ 
-* up to 20 tenders belonging to buyers with only one ocid
-* up to 20 tenders belonging to the buyer with the highest number of ocids
+* reference to up to 20 compiled releases belonging to buyers with only one ocid
+* reference to up to 20 compiled releases belonging to the buyer with the highest number of ocids
