@@ -11,3 +11,7 @@
 *  [awards.value.repetition](./Dataset-level-checks/awards.value.repetition)
 *  [buyer.distribution](./Dataset-level-checks/buyer.distribution)
 *  [tender.status.distribution](./Dataset-level-checks/tender.status.distribution)
+*  [relatedProcesses.distribution](./Dataset-level-checks/relatedProcesses.distribution)
+*  [RelatedProcess.identifier.reference](./Dataset-level-checks/RelatedProcess.identifier.reference)
+*  [RelatedProcess.title.consistent](./Dataset-level-checks/RelatedProcess.title.consistent)
+*  [CODE.distribution](./Dataset-level-checks/CODE.distribution)
