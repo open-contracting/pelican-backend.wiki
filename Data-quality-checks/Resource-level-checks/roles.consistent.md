@@ -1,5 +1,7 @@
 This rule can be applied to any instance of  `$ref: "#/definitions/OrganizationReferenxw` from [OCDS schema](http://standard.open-contracting.org/latest/en/release-schema.json) if it has `id` set and exactly one reference with a given `id` exists in `parties` array.
 
+Otherwise, the value is undefined.
+
 It fails if
 
 * referenced organization from `parties` does not have a given role within its roles
