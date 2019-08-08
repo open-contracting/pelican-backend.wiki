@@ -6,7 +6,7 @@ It fails if
 
 It passes if
 
-* referenced organization from `parties` does a given role set
+* referenced organization from `parties` has a given role set
 
 Metadata
 
