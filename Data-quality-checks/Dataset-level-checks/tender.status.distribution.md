@@ -27,5 +27,5 @@ The value of this check is
 
 Metadata
 
-* share of all enum values present
+* share of all enum values
 * reference to up to 20 sample resources for each `status` with a share higher than 0%
