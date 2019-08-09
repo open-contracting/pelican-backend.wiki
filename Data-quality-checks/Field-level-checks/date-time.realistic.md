@@ -1,5 +1,5 @@
 This rule controls fields of type date-time.  
-To pass this control value of such field must fulfill the condition `1970-01-01 <= value <= today+50 years`  
+To pass this control value of such field must fulfill the condition `1970-01-01 <= value <= 2050-01-01`  
 This rule is applied to the following list of fields
 
 * date
