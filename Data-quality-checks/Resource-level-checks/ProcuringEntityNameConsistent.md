@@ -1,0 +1,1 @@
+Result of this check consists of the application of [OrganizationReference.name.consistent](./OrganizationReference.name.consistent) rule on `tender.procuringEntity`
