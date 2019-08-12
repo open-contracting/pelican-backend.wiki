@@ -1,0 +1,1 @@
+Result of this check consists of the application of [OrganizationReference.name.consistent](./OrganizationReference.name.consistent) rule on all supplier organizations within the resource - `contract[i].implementation.transactions[j].payer`
