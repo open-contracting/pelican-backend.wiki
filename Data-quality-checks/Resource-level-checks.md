@@ -12,6 +12,7 @@
 | Rule | Related checks |
 | ---- | -------------- |
 |[OrganizationReference.id.reference](Resource-level-checks/OrganizationReference.id.reference)|[SupplierReference](./Resource-level-checks/SupplierReference)<br>[BuyerReference](./Resource-level-checks/BuyerReference)<br>[ProcuringEntityReference](./Resource-level-checks/ProcuringEntityReference)<br>[TenderersReference](./Resource-level-checks/TenderersReference)<br>[PayerReference](./Resource-level-checks/PayerReference)<br>[PayeeReference](./Resource-level-checks/PayeeReference)|
+|[OrganizationReference.name.consistent](Resource-level-checks/OrganizationReference.name.consistent)|[SupplierNameConsistent](./Resource-level-checks/SupplierNameConsistent)<br>[BuyerNameConsistent](./Resource-level-checks/BuyerNameConsistent)<br>[ProcuringEntityNameConsistent](./Resource-level-checks/ProcuringEntityNameConsistent)<br>[TenderersNameConsistent](./Resource-level-checks/TenderersNameConsistent)<br>[PayerNameConsistent](./Resource-level-checks/PayerNameConsistent)<br>[PayeeNameConsistent](./Resource-level-checks/PayeeNameConsistent)|
 |[tender.status.coherent](Resource-level-checks/tender.status.coherent)||
 |[awards[].status.coherent](Resource-level-checks/awards[].status.coherent)||
 |[contracts[].status.coherent](Resource-level-checks/contracts[].status.coherent)||
