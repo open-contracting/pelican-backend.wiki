@@ -4,12 +4,12 @@ This check can be performed if at least one of the following pairs of dates exis
 
 `period` stands for all instances of
 
-* Tender.tenderPeriod
-* Tender.enquiryPeriod
-* Tender.awardPeriod
-* Tender.contractPeriod
-* Award.contractPeriod
-* Contract.period
+* `tender.tenderPeriod`
+* `tender.enquiryPeriod`
+* `tender.awardPeriod`
+* `tender.contractPeriod`
+* `award.contractPeriod`
+* `contract.period`
 
 Otherwise, the value is undefined
 
