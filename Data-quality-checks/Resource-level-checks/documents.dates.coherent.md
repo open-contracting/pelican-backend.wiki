@@ -4,7 +4,7 @@ This check can be performed if at least one of the following pairs of dates exis
 * `document.datePublished`, `date`
 * `document.dateModified`, `date`
 
-`document` states for all instances of
+`document` stands for all instances of
 * `planning.documents[]` 
 * `tender.documents[]`
 * `awards[i].documents[]`
