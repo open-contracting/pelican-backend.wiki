@@ -1,4 +1,8 @@
-This check can be performed if at least one instance of `$ref: "#/definitions/Period` from [OCDS schema](http://standard.open-contracting.org/latest/en/release-schema.json) exists. Namely, it can be fields
+This check can be performed if at least one of the following pairs of dates exists
+
+* `period.startDate`, `period.endDate`
+
+`period` stands for all instances of
 
 * Tender.tenderPeriod
 * Tender.enquiryPeriod
@@ -7,6 +11,6 @@ This check can be performed if at least one instance of `$ref: "#/definitions/Pe
 * Award.contractPeriod
 * Contract.period
 
-Otherwise, the value is undefined.
+Otherwise, the value is undefined
 
-Result of this check consists of the application of [Period.coherent](./Period.coherent) rule on all instances of `Period`
+Result of this check consists of the application of [dates.coherent](./dates.coherent) rule on all above-mentioned pairs of dates
