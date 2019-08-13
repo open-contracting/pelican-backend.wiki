@@ -3,7 +3,7 @@ This check can be performed if at least one of the following pairs of dates exis
 * `milestone.dateModified`, `date`
 * `milestone.dateMet`, `date`
 
-`milestone` states for all instances of
+`milestone` stands for all instances of
 * `planning.milestones[]` 
 * `tender.milestones[]`
 * `contracts[i].milestones[]`
