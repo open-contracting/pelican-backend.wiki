@@ -5,10 +5,11 @@ This check can be performed if at least one of the following pairs of dates exis
 *  `tender.tenderPeriod.endDate`, `contracts[i].dateSigned`
 *  `contracts[i].dateSigned`, `date`
 *  `tender.tenderPeriod.endDate`, `awards[i].date`
-*  `tender.tenderPeriod.endDate`, `contracts[i].dateSigned`
 *  `awards[i].date`, `date`
 *  `awards[i].date`, `contracts[j].dateSigned`
     * only pairs where awards[i].id = contracts[j].awardID
+*  `contracts[i].dateSigned`, `contracts[i].implementation.transactions[j].date`
+    * only compare transactions that relates to the specific contract (those that are nested in a particular contract object)
 
 Otherwise, the value is undefined
 
