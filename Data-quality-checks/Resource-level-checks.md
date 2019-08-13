@@ -24,7 +24,8 @@
 |[tender.value.consistent](Resource-level-checks/tender.value.consistent)||
 |[contracts.value.consistent](Resource-level-checks/contracts.value.consistent)|[contracts.value.consistent](./Resource-level-checks/ContractsValueConsistent)|
 |[parties.roles.consistent](Resource-level-checks/parties.roles.consistent)||
-|[Period.durationInDays.consistent](Resource-level-checks/Period.durationInDays.consistent)|[Perion.durationInDaysConsistent](./Resource-level-checks/PeriodDurationInDaysConsistent)|
+|[Period.durationInDays.consistent](Resource-level-checks/Period.durationInDays.consistent)|[Period.durationInDaysConsistent](./Resource-level-checks/PeriodDurationInDaysConsistent)|
+|[tender.milestones[].status.coherent](Resource-level-checks/tender.milestones[].status.coherent)|[tender.milestones[].status.coherent](./Resource-level-checks/TenderMilestonesStatusCoherent)|
 |||
 |||
 |||
