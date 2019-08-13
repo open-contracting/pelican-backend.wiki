@@ -1,0 +1,1 @@
+This check is calculated by application of [contracts[].implementation.transactions.value.consistent](./contracts[].implementation.transactions.value.consistent) rule on all distinct `contracts` in a compiled release
