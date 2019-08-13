@@ -24,5 +24,5 @@
 |[dates.coherent](Resource-level-checks/dates.coherent)|[dates.coherent](./Resource-level-checks/DatesCoherent)|
 |[tender.value.consistent](Resource-level-checks/tender.value.consistent)||
 |[contracts.value.consistent](Resource-level-checks/contracts.value.consistent)|[contracts.value.consistent](./Resource-level-checks/ContractsValueConsistent)|
-|||
+|[parties.roles.consistent](Resource-level-checks/parties.roles.consistent)||
 |||
