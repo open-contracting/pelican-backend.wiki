@@ -24,4 +24,8 @@
 |[tender.value.consistent](Resource-level-checks/tender.value.consistent)||
 |[contracts.value.consistent](Resource-level-checks/contracts.value.consistent)|[contracts.value.consistent](./Resource-level-checks/ContractsValueConsistent)|
 |[parties.roles.consistent](Resource-level-checks/parties.roles.consistent)||
+|[Period.durationInDays.consistent](Resource-level-checks/Period.durationInDays.consistent)||
+|||
+|||
+|||
 |||
