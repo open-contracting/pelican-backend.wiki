@@ -19,6 +19,8 @@
 [ocid.prefix](./Field-level-checks/ocid.format)  
 [non-negative](./Field-level-checks/non-negative)  
 [date-time.realistic](./Field-level-checks/date-time.realistic)  
-[language.codelist](./Field-level-checks/language.codelist)
-[email.format](./Field-level-checks/email.format)
+[language.codelist](./Field-level-checks/language.codelist)  
+[email.format](./Field-level-checks/email.format)  
+[telephone.format](./Field-level-checks/telephone.format)  
+[description.length](./Field-level-checks/document.description.length) 
 
