@@ -16,6 +16,7 @@
 |[tender.status.coherent](Resource-level-checks/tender.status.coherent)||
 |[awards[].status.coherent](Resource-level-checks/awards[].status.coherent)||
 |[contracts[].status.coherent](Resource-level-checks/contracts[].status.coherent)||
+|[milestone.status.coherent](Resource-level-checks/milestone.status.coherent)||
 |[tender.procurementMethod.numberOfTenderers.coherent](Resource-level-checks/tender.procurementMethod.numberOfTenderers.coherent)||
 |[tender.numberOfTenderers.tenderers.consistent](Resource-level-checks/tender.numberOfTenderers.tenderers.consistent)||
 |[roles.consistent](Resource-level-checks/roles.consistent)|[tender.procuringEntity->roles.consistent](Resource-level-checks/tender.procuringEntity->roles.consistent)<br>[buyer->roles.consistent](Resource-level-checks/buyer->roles.consistent)<br>[contracts[].implementation.transactions[].payer->roles.consistent](Resource-level-checks/contracts[].implementation.transactions[].payer->roles.consistent)<br>[contracts[].implementation.transactions[].payee->roles.consistent](Resource-level-checks/contracts[].implementation.transactions[].payee->roles.consistent)<br>[tender.tenderers[]->roles.consistent](Resource-level-checks/tender.tenderers[]->roles.consistent)<br>[awards[].suppliers[]->roles.consistent](Resource-level-checks/awards[].suppliers[]->roles.consistent)|
