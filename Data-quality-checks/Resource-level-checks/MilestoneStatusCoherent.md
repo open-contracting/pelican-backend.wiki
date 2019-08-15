@@ -1,4 +1,4 @@
-This check is calculated by application of [milestone.status.consistent](./milestone.status.consistent) rule on all instances of `$ref: "#/definitions/Milestone"` from
+This check is calculated by application of [milestone.status.coherent](./milestone.status.coherent) rule on all instances of `$ref: "#/definitions/Milestone"` from
 
 * planning.milestones[]
 * tender.milestones[]
