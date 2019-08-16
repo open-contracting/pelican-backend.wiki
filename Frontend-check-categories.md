@@ -1,2 +1,2 @@
 # [x/y](./x-over-y)
-*  *  [URL.availability](./Dataset-level-checks/URL.availability)
+*  [URL.availability](Data-quality-checks/Dataset-level-checks/URL.availability)
