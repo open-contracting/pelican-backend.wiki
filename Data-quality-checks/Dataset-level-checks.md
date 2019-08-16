@@ -15,3 +15,5 @@
 *  [RelatedProcess.identifier.reference](./Dataset-level-checks/RelatedProcess.identifier.reference)
 *  [RelatedProcess.title.consistent](./Dataset-level-checks/RelatedProcess.title.consistent)
 *  [CODE.distribution](./Dataset-level-checks/CODE.distribution)
+
+[Frontend check categories](Frontend check categories)
