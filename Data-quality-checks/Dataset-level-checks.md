@@ -10,6 +10,7 @@
 *  [contracts.value.repetition](./Dataset-level-checks/contracts.value.repetition)
 *  [awards.value.repetition](./Dataset-level-checks/awards.value.repetition)
 *  [buyer.distribution](./Dataset-level-checks/buyer.distribution)
+*  [supplier.distribution](./Dataset-level-checks/supplier.distribution)
 *  [tender.status.distribution](./Dataset-level-checks/tender.status.distribution)
 *  [relatedProcesses.distribution](./Dataset-level-checks/relatedProcesses.distribution)
 *  [RelatedProcess.identifier.reference](./Dataset-level-checks/RelatedProcess.identifier.reference)
