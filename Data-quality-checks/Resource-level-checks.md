@@ -29,7 +29,7 @@
 |[parties.roles.consistent](Resource-level-checks/parties.roles.consistent)||
 |[Period.durationInDays.consistent](Resource-level-checks/Period.durationInDays.consistent)|[Period.durationInDaysConsistent](./Resource-level-checks/PeriodDurationInDaysConsistent)|
 |[tender.milestones[].status.coherent](Resource-level-checks/tender.milestones[].status.coherent)|[tender.milestones[].status.coherent](./Resource-level-checks/TenderMilestonesStatusCoherent)|
-|[Value.realistic](./Resource-level-checks/Value.realistic)||
+|[Value.realistic](Resource-level-checks/Value.realistic)|[Value.realistic](./Resource-level-checks/ValueRealistic)|
 |||
 |||
 |||
