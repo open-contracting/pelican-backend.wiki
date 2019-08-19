@@ -23,8 +23,8 @@ Example:
             ],
             "share": 0.14216
          }
-      }
-   },
-   "version": 1.0
+      },
+      "version": 1.0   
+   }
 }
 ```
