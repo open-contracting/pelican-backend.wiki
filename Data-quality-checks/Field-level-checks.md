@@ -22,5 +22,5 @@
 [language.codelist](./Field-level-checks/language.codelist)  
 [email.format](./Field-level-checks/email.format)  
 [telephone.format](./Field-level-checks/telephone.format)  
-[description.length](./Field-level-checks/document.description.length) 
-
+[document.description.length](./Field-level-checks/document.description.length) 
+[documentType.coherent](./Field-level-checks/documentType.coherent)
