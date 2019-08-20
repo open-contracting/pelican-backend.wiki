@@ -24,3 +24,4 @@
 [telephone.format](./Field-level-checks/telephone.format)  
 [document.description.length](./Field-level-checks/document.description.length)   
 [documentType.coherent](./Field-level-checks/documentType.coherent)
+[document.format.codelist](./Field-level-checks/document.format.codelist)
