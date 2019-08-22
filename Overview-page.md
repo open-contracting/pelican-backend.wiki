@@ -1,5 +1,7 @@
 # Kingfisher metadata
 
+Basic information about the dataset processing in Kingfisher
+
 ## Collection ID
 
 We have it. It's information that we need to give to the worker that extracts data from Kingfisher
@@ -17,6 +19,8 @@ Date when the compilation of the original collection started/ended
 [TODO James]
 
 # Dataset metadata
+
+Basic information about the dataset itself
 
 ## Publisher
 
@@ -61,6 +65,8 @@ SELECT max(data->>'date') FROM schema.data_item where dataset_id = ?
 ```
 
 # DQT metadata
+
+Basic information about the dataset processing in DQT
 
 ## Processing start/end
 
