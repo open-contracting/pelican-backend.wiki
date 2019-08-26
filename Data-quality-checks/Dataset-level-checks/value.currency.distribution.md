@@ -7,3 +7,5 @@ Apply a [CODE.distribution](CODE.distribution) check on values from fields
 * contracts.implementation.transactions.value
 
 collected from all compiled releases
+
+There is no value to be tested
