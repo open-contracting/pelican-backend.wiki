@@ -5,6 +5,7 @@ Apply a [CODE.distribution](CODE.distribution) check on values from fields
 * contracts.documents.documentType
 * contracts.implementation.documents.documentType
 * contracts.milestones.documents.documentType
+
 collected from all compiled releases
 
 There is no value to be tested
