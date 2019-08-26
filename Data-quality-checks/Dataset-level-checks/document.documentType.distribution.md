@@ -8,4 +8,4 @@ Apply a [CODE.distribution](CODE.distribution) check on values from fields
 
 collected from all compiled releases
 
-There is no value to be tested
+There is no input value to be tested
