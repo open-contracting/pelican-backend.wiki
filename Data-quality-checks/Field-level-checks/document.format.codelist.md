@@ -4,12 +4,12 @@ The only exception is `offline/print` value which can be used if the described d
 
 This check is applied to
 
-*  planning.documents
-*  tender.documents
-*  awards.documents
-*  contracts.documents
-*  contracts.implementation.documents
-*  planning.milestones.documents
-*  tender.milestones.documents
-*  contracts.milestones.documents
-*  contracts.implementation.milestones.documents
+*  planning.documents.format
+*  tender.documents.format
+*  awards.documents.format
+*  contracts.documents.format
+*  contracts.implementation.documents.format
+*  planning.milestones.documents.format
+*  tender.milestones.documents.format
+*  contracts.milestones.documents.format
+*  contracts.implementation.milestones.documents.format
