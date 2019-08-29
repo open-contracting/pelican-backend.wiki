@@ -23,9 +23,9 @@
 |[contracts[].awardID.reference](Resource-level-checks/contracts[].awardID.reference)|[contracts[].awardID.reference](./Resource-level-checks/ContractsAwardReference)|✓|
 |[dates.coherent](Resource-level-checks/dates.coherent)|[dates.coherent](./Resource-level-checks/DatesCoherent)<br>[documents.dates.coherent](./Resource-level-checks/documents.dates.coherent)<br>[milestones.dates.coherent](./Resource-level-checks/milestones.dates.coherent)<br>[Period.coherent](./Resource-level-checks/PeriodCoherent)<br>[amendments.dates.coherent](./Resource-level-checks/amendments.dates.coherent)|
 |[tender.value.consistent](Resource-level-checks/tender.value.consistent)||✓|
-|[contracts.value.consistent](Resource-level-checks/contracts.value.consistent)|[contracts.value.consistent](./Resource-level-checks/ContractsValueConsistent)|
+|[contracts.value.consistent](Resource-level-checks/contracts.value.consistent)|[contracts.value.consistent]✓|(./Resource-level-checks/ContractsValueConsistent)|
 |[awards.value.consistent](Resource-level-checks/awards.value.consistent)|[awards.value.consistent](./Resource-level-checks/AwardsValueConsistent)|
-|[contracts[].implementation.transactions.value.consistent](Resource-level-checks/contracts[].implementation.transactions.value.consistent)|[contracts[].implementation.transactions.value.consistent](./Resource-level-checks/ContractsImplementationTransactionsValueConsistent)|
+|[contracts[].implementation.transactions.value.consistent](Resource-level-checks/contracts[].implementation.transactions.value.consistent)|[contracts[].implementation.transactions.value.consistent](./Resource-level-checks/ContractsImplementationTransactionsValueConsistent)|✓|
 |[parties.roles.consistent](Resource-level-checks/parties.roles.consistent)||
 |[Period.durationInDays.consistent](Resource-level-checks/Period.durationInDays.consistent)|[Period.durationInDaysConsistent](./Resource-level-checks/PeriodDurationInDaysConsistent)|
 |[tender.milestones[].status.coherent](Resource-level-checks/tender.milestones[].status.coherent)|[tender.milestones[].status.coherent](./Resource-level-checks/TenderMilestonesStatusCoherent)|
