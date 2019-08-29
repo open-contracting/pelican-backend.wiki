@@ -26,10 +26,10 @@
 |[contracts.value.consistent](Resource-level-checks/contracts.value.consistent)|[contracts.value.consistent](./Resource-level-checks/ContractsValueConsistent)|✓|
 |[awards.value.consistent](Resource-level-checks/awards.value.consistent)|[awards.value.consistent](./Resource-level-checks/AwardsValueConsistent)|
 |[contracts[].implementation.transactions.value.consistent](Resource-level-checks/contracts[].implementation.transactions.value.consistent)|[contracts[].implementation.transactions.value.consistent](./Resource-level-checks/ContractsImplementationTransactionsValueConsistent)|✓|
-|[parties.roles.consistent](Resource-level-checks/parties.roles.consistent)||
-|[Period.durationInDays.consistent](Resource-level-checks/Period.durationInDays.consistent)|[Period.durationInDaysConsistent](./Resource-level-checks/PeriodDurationInDaysConsistent)|
+|[parties.roles.consistent](Resource-level-checks/parties.roles.consistent)||✓|
+|[Period.durationInDays.consistent](Resource-level-checks/Period.durationInDays.consistent)|[Period.durationInDaysConsistent](./Resource-level-checks/PeriodDurationInDaysConsistent)|✓|
 |[tender.milestones[].status.coherent](Resource-level-checks/tender.milestones[].status.coherent)|[tender.milestones[].status.coherent](./Resource-level-checks/TenderMilestonesStatusCoherent)|
-|[Value.realistic](Resource-level-checks/Value.realistic)|[Value.realistic](./Resource-level-checks/ValueRealistic)|
+|[Value.realistic](Resource-level-checks/Value.realistic)|[Value.realistic](./Resource-level-checks/ValueRealistic)|✓|
 |||
 |||
 |||
