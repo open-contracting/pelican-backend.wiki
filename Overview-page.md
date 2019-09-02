@@ -17,7 +17,7 @@ INNER JOIN collection AS b ON a.transform_from_collection_id = b.id
 AND a.id = 584;
 ```
 
-The original collection (b.id) is 582. We'll need this in other queries.
+`The original collection (b.id) is 582`. We'll need this in other queries.
 
 ### Compilation start, Compilation end
 
