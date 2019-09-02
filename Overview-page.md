@@ -8,15 +8,26 @@ We have it. It's information that we need to give to the worker that extracts da
 
 ### Processing start, Processing end
 
-Date when the processing of a given dataset started/ended in Kingfisher
+Date when the processing of a given dataset started/ended in Kingfisher. For the following examples the `collection_id = 584`
 
-[TODO James] 
+```
+SELECT b.id, b.store_start_at, b.store_end_at
+FROM collection AS a
+INNER JOIN collection AS b ON a.transform_from_collection_id = b.id
+AND a.id = 584;
+```
+
+The original collection (b.id) is 582. We'll need this in other queries.
 
 ### Compilation start, Compilation end
 
 Date when the compilation of the original collection started/ended
 
-[TODO James]
+```
+SELECT store_start_at, store_end_at
+FROM collection
+WHERE collection_id = 584;
+```
 
 # Dataset metadata
 
@@ -26,37 +37,64 @@ Basic information about the dataset itself
 
 Name of the publisher
 
-[TODO James]
+```
+SELECT data->'publisher'->>'name'
+FROM package_data
+INNER JOIN release_with_collection ON package_data_id = package_data.id
+WHERE collection_id = 582
+LIMIT 1;
+```
+
+It's possible for the metadata to have multiple publishers, in which case you can remove the LIMIT and use DISTINCT (depends what you want to display). The same query might need to be run on record_with_collection (I don't think there's a way to determine which table contains data for a collection). The same caveats apply to other metadata.
 
 ### URL
 
 One or more URLs relevant to the dataset. Best is the URL where the data can be downloaded.
 
-[TODO James]
+* The URL where the data can be downloaded isn't presently available.
 
 ### OCID prefix
 
 Prefix or prefixes that a given publisher uses in its data
 
-[TODO James]
+```
+SELECT LEFT(ocid, 11) AS ocid_prefix
+FROM release_with_collection INNER JOIN package_data ON package_data_id = package_data.id
+WHERE collection_id = 582
+LIMIT 1;
+```
 
 ### Data license
 
 Name and URL to the description of a license which is used for data publishing
 
-[TODO James]
+```
+SELECT data->>'license'
+FROM package_data
+INNER JOIN release_with_collection ON package_data_id = package_data.id
+WHERE collection_id = 582
+LIMIT 1;
+```
 
 ### Extensions
 
 List of extension used within a dataset and link to the documentation of each extension
 
-[TODO James]
+* This is essentially the same query as data license, except you should aggregate the arrays in data->>'extensions' with all the unique extension URLs.
 
 ### Published from/to
 
-Minimum `date` from all compiled releases of a given dataset
+* Minimum `date` from all compiled releases of a given dataset
 ```
 SELECT min(data->>'date') FROM schema.data_item where dataset_id = ?
+```
+
+* information from original collection
+```
+SELECT MIN(data->>'date'), MAX(data->>'date')
+FROM data
+INNER JOIN release_with_collection ON data_id = data.id
+WHERE collection_id = 582;
 ```
 
 Maximum `date` from all compiled releases of a given dataset
