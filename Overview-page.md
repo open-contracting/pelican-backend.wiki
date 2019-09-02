@@ -99,11 +99,6 @@ INNER JOIN release_with_collection ON data_id = data.id
 WHERE collection_id = 582;
 ```
 
-Maximum `date` from all compiled releases of a given dataset
-```
-SELECT max(data->>'date') FROM schema.data_item where dataset_id = ?
-```
-
 # DQT metadata
 
 Basic information about the dataset processing in DQT
