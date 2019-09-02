@@ -80,16 +80,18 @@ LIMIT 1;
 
 List of extension used within a dataset and link to the documentation of each extension
 
-* This is essentially the same query as data license, except you should aggregate the arrays in data->>'extensions' with all the unique extension URLs.
+```
+WITH extensions as (SELECT data
+FROM package_data
+INNER JOIN release_with_collection ON package_data_id = package_data.id
+WHERE collection_id = 449
+LIMIT 1) 
+SELECT jsonb_array_elements_text(data->'extensions') FROM extensions
+```
 
 ### Published from/to
 
-* Minimum `date` from all compiled releases of a given dataset
-```
-SELECT min(data->>'date') FROM schema.data_item where dataset_id = ?
-```
-
-* information from original collection
+* information from original collection before compilation
 ```
 SELECT MIN(data->>'date'), MAX(data->>'date')
 FROM data
