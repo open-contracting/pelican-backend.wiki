@@ -26,7 +26,7 @@ Date when the compilation of the original collection started/ended
 ```
 SELECT store_start_at, store_end_at
 FROM collection
-WHERE collection_id = 584;
+WHERE id = 584;
 ```
 
 # Dataset metadata
