@@ -108,6 +108,10 @@ SELECT max(data->>'date') FROM schema.data_item where dataset_id = ?
 
 Basic information about the dataset processing in DQT
 
-### Processing start/end
+### Data extraction start/end
+
+[TODO Jakub]
+
+### Checks calculation start/end
 
 [TODO Jakub]
