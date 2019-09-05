@@ -1,3 +1,4 @@
+# Methodology
 * Field to be checked is defined using a path
   * e.g. 'awards.suppliers.identifier'
 * If some field on a path is an array the check is performed on one resource as many times as is the number of instances in the array
@@ -15,7 +16,7 @@
 * All rules defined within a check has to pass otherwise the check fails
 * Check result has to identify which rule failed
 
-## Checks
+# Checks
 [ocid.prefix](./Field-level-checks/ocid.format)  
 [non-negative](./Field-level-checks/non-negative)  
 [date-time.realistic](./Field-level-checks/date-time.realistic)  
