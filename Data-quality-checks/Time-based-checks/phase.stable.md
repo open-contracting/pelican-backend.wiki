@@ -11,13 +11,3 @@ This check controls that each OCID in the new dataset has the same or higher num
 The check passes
 
 * if the value of the check is 100% or higher
-
-Metadata
-* planningPresentOld (bolean)
-* planningPresentNew (bolean)
-* tenderPresentOld (bolean)
-* tenderPresentNew (bolean)
-* numberOfAwardsOld
-* numberOfAwardsNew
-* numberOfContractsOld
-* numberOfContractsNew
