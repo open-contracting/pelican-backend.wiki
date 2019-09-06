@@ -10,6 +10,7 @@
 *  [contracts.value.repetition](./Dataset-level-checks/contracts.value.repetition)
 *  [awards.value.repetition](./Dataset-level-checks/awards.value.repetition)
 *  [buyer.distribution](./Dataset-level-checks/buyer.distribution)
+*  [buyer.repetition](./Dataset-level-checks/buyer.repetition)
 *  [buyer.name.distribution](./Dataset-level-checks/buyer.name.distribution)
 *  [supplier.distribution](./Dataset-level-checks/supplier.distribution) - right now it's a mess :)
 *  [tender.status.distribution](./Dataset-level-checks/tender.status.distribution)
