@@ -24,9 +24,9 @@ The check fails
 * if the share of the biggest buyer on the total number of compiled releases is not within interval <1%-50%)
 
 Metadata
-* for three biggest buyers their
+* for the biggest buyer
   * `buyer.identifier.id` and `buyer.identifier.scheme`
-  * number of compiledReleases
+  * number of compiledReleases belonging to this buyer
   * share on total number of distinct compiled releases with an identifiable buyer 
 * total number of distinct compiled releases with an identifiable buyer
 * reference to up to 20 compiled releases belonging to the biggest buyer
