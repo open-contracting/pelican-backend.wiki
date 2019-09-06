@@ -7,6 +7,7 @@
 * One check is an aggregated result of all comparisons of the same type
 * Each check has a value from 0 to 100%
   * the value is calculated as (Successful comparisons*100)/(Number of comparisons)
+* The check will pass if the value is higher than a limit defined be each check separately
 
 # Checks
 [ocid.persistent](./Time-based-checks/ocid.persistent)  
