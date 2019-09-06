@@ -28,4 +28,5 @@ Metadata
   * 21 - 50 ocids
   * 51 - 100 ocids
   * 100+ 
+* total number of ocids with identifiable buyer
 * reference to up to 20 compiled releases belonging to buyers with only one ocid
