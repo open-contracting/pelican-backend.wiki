@@ -3,3 +3,4 @@
 *  [Frontend check categories](Frontend check categories)
 *  [Test collections](test collections)
 *  [Overview page](Overview page) information and how to get it
+*  [Starting workers](Starting workers)
