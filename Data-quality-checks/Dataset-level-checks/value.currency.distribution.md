@@ -4,7 +4,7 @@ Apply a [CODE.distribution](CODE.distribution) check on values from fields
 * awards.value.currency
 * contracts.value.currency
 * planning.budget.value.currency
-* contracts.implementation.transactions.value
+* contracts.implementation.transactions.value.currency
 
 collected from all compiled releases
 
