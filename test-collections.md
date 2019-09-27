@@ -3,4 +3,12 @@
 |450|honduras_oncae|397|
 |608|uk_contracts_finder|147||
 |536|australia|225||
-|486|afghanistan_releases|||
+|613|afghanistan_releases|486||
+|557|armenia|57||
+|533|scotland|123||
+|632|australia_nsw|530||
+|495|uruguay_historical|524||
+|617|moldova_releases|10||
+|584|georgia_releases|178||
+|602|canada_buyandsell|361||
+|283|digiwhist_czech_republic|||
