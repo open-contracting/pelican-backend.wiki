@@ -8,7 +8,7 @@
 |533|scotland|123||
 |632|australia_nsw|530||
 |524|uruguay_historical|496||
-|617|moldova_releases|10||
+|617|moldova_releases|11||
 |584|georgia_releases|178||
 |602|canada_buyandsell|361||
 |283|digiwhist_czech_republic|||
