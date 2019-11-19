@@ -1,7 +1,7 @@
 This rule can be applied if and only if
 
 * for a particular contract exists non-empty `contracts[i].implementation.transactions` array
-* for a particular `contracts.awardID` exists exactly one item in `awards` array.
+* ~~for a particular `contracts.awardID` exists exactly one item in `awards` array.~~
 * all relevant values have `currency` and `amount` fields set
 * all relevant values either have the same currency or can be converted to USD using `date` field
 * relevant values
