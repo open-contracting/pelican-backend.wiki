@@ -10,7 +10,7 @@ This check can be performed if at least one of the following pairs of dates exis
 * `awards[i].documents[]`
 * `contracts[i].documents[]`
 * `contracts[i].implementation.documents[]`
-* `contracts[i].milestones[j].documents[]`
+* ~~`contracts[i].milestones[j].documents[]`~~
 
 Otherwise, the value is undefined
 
