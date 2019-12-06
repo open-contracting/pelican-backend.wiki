@@ -8,6 +8,8 @@ A random sample of X values is taken and tested whether a GET request for each U
     * tender.documents
     * awards[i].documents
     * contracts[i].documents
+    * contracts.implementation.documents.url
+    * contracts.milestones.documents.url
 *  try a GET request for a given URL and store whether this call was succesfull or not
 
 This check passes
