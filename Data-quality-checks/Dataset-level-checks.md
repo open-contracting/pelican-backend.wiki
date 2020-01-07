@@ -23,7 +23,7 @@
 *  [milestone.type.distribution](./Dataset-level-checks/milestone.type.distribution)
 *  [document.documentType.distribution](./Dataset-level-checks/document.documentType.distribution)
 *  [value.currency.distribution](./Dataset-level-checks/value.currency.distribution)
-*  [relatedProcess.relation.distribution](./Dataset-level-checks/relatedProcess.relation.distribution)
+*  [relatedProcesses.relation.distribution](./Dataset-level-checks/relatedProcesses.relation.distribution)
 *  [relatedProcesses.distribution](./Dataset-level-checks/relatedProcesses.distribution)
 *  [RelatedProcess.identifier.reference](./Dataset-level-checks/RelatedProcess.identifier.reference)
 *  [RelatedProcess.title.consistent](./Dataset-level-checks/RelatedProcess.title.consistent)
