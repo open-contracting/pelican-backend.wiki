@@ -8,8 +8,11 @@ It fails if
 
 It passes if
 
-* at least one organization exists in parties array with a proper id set
+* exactly one organization exists in parties array with a proper id set
 
 Metadata will contain
 
 * path to a tested instance of OrganizationReference
+* reason for the failure
+  * no referenced object
+  * multiple referenced objects
