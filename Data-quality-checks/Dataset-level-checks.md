@@ -28,5 +28,6 @@
 *  [RelatedProcess.identifier.reference](./Dataset-level-checks/RelatedProcess.identifier.reference)
 *  [RelatedProcess.title.consistent](./Dataset-level-checks/RelatedProcess.title.consistent)
 *  [CODE.distribution](./Dataset-level-checks/CODE.distribution)
+*  [tender.id.unique](./Dataset-level-checks/tender.id.unique)
 
 [Frontend check categories](Frontend check categories)
