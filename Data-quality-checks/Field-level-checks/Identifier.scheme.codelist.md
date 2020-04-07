@@ -14,5 +14,5 @@
 * contracts.implementation.transactions.payer.additionalIdentifiers
 * contracts.implementation.transactions.payee.identifier
 * contracts.implementation.transactions.payee.additionalIdentifiers
-* contracts.implementation.transactions.providerOrganization.identifier
-* contracts.implementation.transactions.receiverOrganization.identifier
+* contracts.implementation.transactions.providerOrganization
+* contracts.implementation.transactions.receiverOrganization
