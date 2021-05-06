@@ -4,4 +4,4 @@ This check can be calculated if and only if exists
 
 Otherwise, the value is undefined.
 
-Result of this check consists of the application of [OrganizationReference](./OrganizationReference.id.reference) rule on all awards[i].suppliers[j]
+Result of this check consists of the application of [OrganizationReference](OrganizationReference.id.reference) rule on all awards[i].suppliers[j]

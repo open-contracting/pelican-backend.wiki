@@ -10,6 +10,6 @@
 * The check will pass if the value is higher than a limit defined be each check separately
 
 # Checks
-[ocid.persistent](./Time-based-checks/ocid.persistent)  
-[tender.title.stable](./Time-based-checks/tender.title.stable)  
-[phase.stable](./Time-based-checks/phase.stable)
+[ocid.persistent](ocid.persistent)  
+[tender.title.stable](tender.title.stable)  
+[phase.stable](phase.stable)

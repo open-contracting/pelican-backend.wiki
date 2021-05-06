@@ -17,14 +17,14 @@
 * Check result has to identify which rule failed
 
 # Checks
-[ocid.prefix](./Field-level-checks/ocid.format)  
-[non-negative](./Field-level-checks/non-negative)  
-[date-time.realistic](./Field-level-checks/date-time.realistic)  
-[language.codelist](./Field-level-checks/language.codelist)  
-[email.format](./Field-level-checks/email.format)  
-[telephone.format](./Field-level-checks/telephone.format)  
-[document.description.length](./Field-level-checks/document.description.length)   
-[documentType.coherent](./Field-level-checks/documentType.coherent)   
-[document.format.codelist](./Field-level-checks/document.format.codelist)   
-[Identifier.scheme.codelist](./Field-level-checks/Identifier.scheme.codelist)
+[ocid.prefix](ocid.format)  
+[non-negative](non-negative)  
+[date-time.realistic](date-time.realistic)  
+[language.codelist](language.codelist)  
+[email.format](email.format)  
+[telephone.format](telephone.format)  
+[document.description.length](document.description.length)   
+[documentType.coherent](documentType.coherent)   
+[document.format.codelist](document.format.codelist)   
+[Identifier.scheme.codelist](Identifier.scheme.codelist)
 

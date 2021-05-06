@@ -1,1 +1,1 @@
-Result of this check consists of the application of [OrganizationReference.name.consistent](./OrganizationReference.name.consistent) rule on all tenderer organizations within the resource - `tender.tenderers[i]`
+Result of this check consists of the application of [OrganizationReference.name.consistent](OrganizationReference.name.consistent) rule on all tenderer organizations within the resource - `tender.tenderers[i]`

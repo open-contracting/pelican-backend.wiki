@@ -1,1 +1,1 @@
-Result of this check consists of the application of [OrganizationReference.name.consistent](./OrganizationReference.name.consistent) rule on all supplier organizations within the resource - `award[i].suppliers[j]`
+Result of this check consists of the application of [OrganizationReference.name.consistent](OrganizationReference.name.consistent) rule on all supplier organizations within the resource - `award[i].suppliers[j]`

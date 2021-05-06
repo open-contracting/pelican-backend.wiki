@@ -5,4 +5,4 @@ The 3 most frequent `tender.value.amount` and `tender.value.currency` combinatio
 # Details
 
 *  collect all `tender.value` values which has both `amount` and `currency` set
-*  use this set of values as an input for the [values repetition calculation algorith](./value.repetition)
+*  use this set of values as an input for the [values repetition calculation algorith](value.repetition)

@@ -6,4 +6,4 @@ If the `currency` value is not 'USD', convert the `amount` value to USD using th
 # Details
 
 *  collect all `contract[i].value` values which has both `amount` and `currency` set
-*  use this set of values as an input for the [values distribution calculation algorith](./value.distribution)
+*  use this set of values as an input for the [values distribution calculation algorith](value.distribution)
