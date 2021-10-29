@@ -15,16 +15,3 @@
   * is the value a two-letter lowercase ISO639-1 code?
 * All rules defined within a check has to pass otherwise the check fails
 * Check result has to identify which rule failed
-
-# Checks
-[ocid.prefix](ocid.format)  
-[non-negative](non-negative)  
-[date-time.realistic](date-time.realistic)  
-[language.codelist](language.codelist)  
-[email.format](email.format)  
-[telephone.format](telephone.format)  
-[document.description.length](document.description.length)   
-[documentType.coherent](documentType.coherent)   
-[document.format.codelist](document.format.codelist)   
-[Identifier.scheme.codelist](Identifier.scheme.codelist)
-
