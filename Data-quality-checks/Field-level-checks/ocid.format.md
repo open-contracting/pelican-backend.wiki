@@ -1,1 +1,0 @@
-To pass this check 'ocid' must start with a [registered prefix](https://standard.open-contracting.org/latest/en/implementation/registration/#existing-prefixes)
