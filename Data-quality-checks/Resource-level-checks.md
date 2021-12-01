@@ -30,6 +30,3 @@
 |[Period.durationInDays.consistent](Period.durationInDays.consistent)|[Period.durationInDaysConsistent](PeriodDurationInDaysConsistent)|✓|
 |[tender.milestones[].status.coherent](tender.milestones[].status.coherent)|[tender.milestones[].status.coherent](TenderMilestonesStatusCoherent)|
 |[Value.realistic](Value.realistic)|[Value.realistic](ValueRealistic)|✓|
-|||
-|||
-|||
