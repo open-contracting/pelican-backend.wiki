@@ -98,15 +98,3 @@ FROM data
 INNER JOIN release_with_collection ON data_id = data.id
 WHERE collection_id = 582;
 ```
-
-# DQT metadata
-
-Basic information about the dataset processing in DQT
-
-### Data extraction start/end
-
-[TODO Jakub]
-
-### Checks calculation start/end
-
-[TODO Jakub]
