@@ -1,5 +1,3 @@
-# Checks
-
 ## Resource level
 
 | Rule | Related checks |
@@ -57,10 +55,3 @@
 * [ocid.persistent](ocid.persistent)  
 * [tender.title.stable](tender.title.stable)  
 * [phase.stable](phase.stable)
-
-# Frontend check categories
-
-* [Pie chart](Pie-chart)
-* [Bar chart](Bar-chart)
-* [Top 3](Top-3)
-* [x/y](x-over-y)
