@@ -5,6 +5,7 @@
 # Frontend check categories
 
 ## [Pie chart](Pie-chart)
+
 *  [tender.mainProcurementCategory.distribution](tender.mainProcurementCategory.distribution)
 *  [tender.status.distribution](tender.status.distribution)
 *  [CODE.distribution](CODE.distribution)
