@@ -9,20 +9,20 @@
 |[tender.status.coherent](tender.status.coherent)||
 |[awards[].status.coherent](awards[].status.coherent)||
 |[contracts[].status.coherent](contracts[].status.coherent)||
-|[milestone.status.coherent](milestone.status.coherent)|[milestone.status.coherent](MilestoneStatusCoherent)|
+|[milestone.status.coherent](milestone.status.coherent)|[MilestoneStatusCoherent](MilestoneStatusCoherent)|
 |[tender.procurementMethod.numberOfTenderers.coherent](tender.procurementMethod.numberOfTenderers.coherent)||
 |[tender.numberOfTenderers.tenderers.consistent](tender.numberOfTenderers.tenderers.consistent)||
 |[roles.consistent](roles.consistent)|[tender.procuringEntity->roles.consistent](tender.procuringEntity->roles.consistent)<br>[buyer->roles.consistent](buyer->roles.consistent)<br>[contracts[].implementation.transactions[].payer->roles.consistent](contracts[].implementation.transactions[].payer->roles.consistent)<br>[contracts[].implementation.transactions[].payee->roles.consistent](contracts[].implementation.transactions[].payee->roles.consistent)<br>[tender.tenderers[]->roles.consistent](tender.tenderers[]->roles.consistent)<br>[awards[].suppliers[]->roles.consistent](awards[].suppliers[]->roles.consistent)|
 |[contracts[].awardID.reference](contracts[].awardID.reference)|[contracts[].awardID.reference](ContractsAwardReference)|
-|[dates.coherent](dates.coherent)|[dates.coherent](DatesCoherent)<br>[documents.dates.coherent](documents.dates.coherent)<br>[milestones.dates.coherent](milestones.dates.coherent)<br>[Period.coherent](PeriodCoherent)<br>[amendments.dates.coherent](amendments.dates.coherent)|
+|[dates.coherent](dates.coherent)|[DatesCoherent](DatesCoherent)<br>[documents.dates.coherent](documents.dates.coherent)<br>[milestones.dates.coherent](milestones.dates.coherent)<br>[PeriodCoherent](PeriodCoherent)<br>[amendments.dates.coherent](amendments.dates.coherent)|
 |[tender.value.consistent](tender.value.consistent)||
-|[contracts.value.consistent](contracts.value.consistent)|[contracts.value.consistent](ContractsValueConsistent)|
-|[awards.value.consistent](awards.value.consistent)|[awards.value.consistent](AwardsValueConsistent)|
-|[contracts[].implementation.transactions.value.consistent](contracts[].implementation.transactions.value.consistent)|[contracts[].implementation.transactions.value.consistent](ContractsImplementationTransactionsValueConsistent)|
+|[contracts.value.consistent](contracts.value.consistent)|[ContractsValueConsistent](ContractsValueConsistent)|
+|[awards.value.consistent](awards.value.consistent)|[AwardsValueConsistent](AwardsValueConsistent)|
+|[contracts[].implementation.transactions.value.consistent](contracts[].implementation.transactions.value.consistent)|[ContractsImplementationTransactionsValueConsistent](ContractsImplementationTransactionsValueConsistent)|
 |[parties.roles.consistent](parties.roles.consistent)||
-|[Period.durationInDays.consistent](Period.durationInDays.consistent)|[Period.durationInDaysConsistent](PeriodDurationInDaysConsistent)|
-|[tender.milestones[].status.coherent](tender.milestones[].status.coherent)|[tender.milestones[].status.coherent](TenderMilestonesStatusCoherent)|
-|[Value.realistic](Value.realistic)|[Value.realistic](ValueRealistic)|
+|[Period.durationInDays.consistent](Period.durationInDays.consistent)|[PeriodDurationInDaysConsistent](PeriodDurationInDaysConsistent)|
+|[tender.milestones[].status.coherent](tender.milestones[].status.coherent)|[TenderMilestonesStatusCoherent](TenderMilestonesStatusCoherent)|
+|[Value.realistic](Value.realistic)|[ValueRealistic](ValueRealistic)|
 
 ## Dataset level
 
@@ -57,9 +57,9 @@
 
 ## Time based
 
-[ocid.persistent](ocid.persistent)  
-[tender.title.stable](tender.title.stable)  
-[phase.stable](phase.stable)
+* [ocid.persistent](ocid.persistent)  
+* [tender.title.stable](tender.title.stable)  
+* [phase.stable](phase.stable)
 
 # Frontend check categories
 
