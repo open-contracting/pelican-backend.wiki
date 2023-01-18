@@ -2,7 +2,6 @@
 
 | Rule | Related checks |
 | ---- | -------------- |
-| [OrganizationReference.name.consistent](OrganizationReference.name.consistent) | [SupplierNameConsistent](SupplierNameConsistent) <br>[BuyerNameConsistent](BuyerNameConsistent) <br>[ProcuringEntityNameConsistent](ProcuringEntityNameConsistent) <br>[TenderersNameConsistent](TenderersNameConsistent) <br>[PayerNameConsistent](PayerNameConsistent) <br>[PayeeNameConsistent](PayeeNameConsistent) |
 | milestone.status.coherent | [MilestoneStatusCoherent](MilestoneStatusCoherent) |
 | tender.milestones[].status.coherent | [TenderMilestonesStatusCoherent](TenderMilestonesStatusCoherent) |
 | [tender.procurementMethod.numberOfTenderers.coherent](tender.procurementMethod.numberOfTenderers.coherent) | |
