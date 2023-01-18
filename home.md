@@ -2,7 +2,6 @@
 
 | Rule | Related checks |
 | ---- | -------------- |
-| [OrganizationReference.id.reference](OrganizationReference.id.reference) | [SupplierReference](SupplierReference) <br>[BuyerReference](BuyerReference) <br>[ProcuringEntityReference](ProcuringEntityReference) <br>[TenderersReference](TenderersReference) <br>[PayerReference](PayerReference) <br>[PayeeReference](PayeeReference) |
 | [OrganizationReference.name.consistent](OrganizationReference.name.consistent) | [SupplierNameConsistent](SupplierNameConsistent) <br>[BuyerNameConsistent](BuyerNameConsistent) <br>[ProcuringEntityNameConsistent](ProcuringEntityNameConsistent) <br>[TenderersNameConsistent](TenderersNameConsistent) <br>[PayerNameConsistent](PayerNameConsistent) <br>[PayeeNameConsistent](PayeeNameConsistent) |
 | milestone.status.coherent | [MilestoneStatusCoherent](MilestoneStatusCoherent) |
 | tender.milestones[].status.coherent | [TenderMilestonesStatusCoherent](TenderMilestonesStatusCoherent) |
