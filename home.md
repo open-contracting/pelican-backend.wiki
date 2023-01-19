@@ -1,16 +1,16 @@
 ## Resource level
 
-| Rule | Related checks |
-| ---- | -------------- |
-| milestone.status.coherent | [MilestoneStatusCoherent](MilestoneStatusCoherent) |
-| tender.milestones[].status.coherent | [TenderMilestonesStatusCoherent](TenderMilestonesStatusCoherent) |
+| Rule | Check |
+| - | - |
+| [milestone.status.coherent](MilestoneStatusCoherent) | |
+| [tender.milestones[].status.coherent](TenderMilestonesStatusCoherent) | |
 | [tender.procurementMethod.numberOfTenderers.coherent](tender.procurementMethod.numberOfTenderers.coherent) | |
 | [tender.numberOfTenderers.tenderers.consistent](tender.numberOfTenderers.tenderers.consistent) | |
-| [contracts[].awardID.reference](contracts[].awardID.reference) | [ContractsAwardReference](ContractsAwardReference) |
+| [contracts[].awardID.reference](contracts[].awardID.reference) | |
 | [tender.value.consistent](tender.value.consistent) | |
-| [contracts.value.consistent](contracts.value.consistent) | [ContractsValueConsistent](ContractsValueConsistent) |
-| [awards.value.consistent](awards.value.consistent) | [AwardsValueConsistent](AwardsValueConsistent) |
-| [contracts[].implementation.transactions.value.consistent](contracts[].implementation.transactions.value.consistent) | [ContractsImplementationTransactionsValueConsistent](ContractsImplementationTransactionsValueConsistent) |
+| [contracts.value.consistent](contracts.value.consistent) | |
+| [awards.value.consistent](awards.value.consistent) | |
+| [contracts[].implementation.transactions.value.consistent](contracts[].implementation.transactions.value.consistent) | |
 | [parties.roles.consistent](parties.roles.consistent) | |
 | [Period.durationInDays.consistent](Period.durationInDays.consistent) | [PeriodDurationInDaysConsistent](PeriodDurationInDaysConsistent) |
 | [Value.realistic](Value.realistic) | [ValueRealistic](ValueRealistic) |
