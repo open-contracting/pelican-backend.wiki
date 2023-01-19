@@ -16,7 +16,6 @@
 *  [tender.mainProcurementCategory.distribution](tender.mainProcurementCategory.distribution)
 *  [buyer.distribution](buyer.distribution)
 *  [buyer.repetition](buyer.repetition)
-*  [buyer.name.distribution](buyer.name.distribution)
 *  [supplier.distribution](supplier.distribution) - right now it's a mess :)
 *  [RelatedProcess.identifier.reference](RelatedProcess.identifier.reference)
 *  [RelatedProcess.title.consistent](RelatedProcess.title.consistent)
