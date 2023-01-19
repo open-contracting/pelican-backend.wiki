@@ -2,8 +2,6 @@
 
 | Rule | Check |
 | - | - |
-| [milestone.status.coherent](MilestoneStatusCoherent) | |
-| [tender.milestones[].status.coherent](TenderMilestonesStatusCoherent) | |
 | [tender.procurementMethod.numberOfTenderers.coherent](tender.procurementMethod.numberOfTenderers.coherent) | |
 | [tender.numberOfTenderers.tenderers.consistent](tender.numberOfTenderers.tenderers.consistent) | |
 | [contracts[].awardID.reference](contracts[].awardID.reference) | |
