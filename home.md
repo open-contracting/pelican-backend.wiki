@@ -2,7 +2,6 @@
 
 | Rule | Check |
 | - | - |
-| [tender.procurementMethod.numberOfTenderers.coherent](tender.procurementMethod.numberOfTenderers.coherent) | |
 | [tender.numberOfTenderers.tenderers.consistent](tender.numberOfTenderers.tenderers.consistent) | |
 | [contracts[].awardID.reference](contracts[].awardID.reference) | |
 | [tender.value.consistent](tender.value.consistent) | |
