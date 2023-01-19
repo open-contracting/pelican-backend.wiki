@@ -7,8 +7,6 @@
 | [contracts.value.consistent](contracts.value.consistent) | |
 | [contracts[].implementation.transactions.value.consistent](contracts[].implementation.transactions.value.consistent) | |
 | [parties.roles.consistent](parties.roles.consistent) | |
-| [Period.durationInDays.consistent](Period.durationInDays.consistent) | [PeriodDurationInDaysConsistent](PeriodDurationInDaysConsistent) |
-| [Value.realistic](Value.realistic) | [ValueRealistic](ValueRealistic) |
 
 ## Dataset level
 
