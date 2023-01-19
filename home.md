@@ -14,9 +14,6 @@
 
 *  [URL.availability](URL.availability)
 *  [tender.mainProcurementCategory.distribution](tender.mainProcurementCategory.distribution)
-*  [tender.value.distribution](tender.value.distribution)
-*  [contracts.value.distribution](contracts.value.distribution)
-*  [awards.value.distribution](awards.value.distribution)
 *  [buyer.distribution](buyer.distribution)
 *  [buyer.repetition](buyer.repetition)
 *  [buyer.name.distribution](buyer.name.distribution)
@@ -27,6 +24,7 @@
 *  [RelatedProcess.title.consistent](RelatedProcess.title.consistent)
 *  [CODE.distribution](CODE.distribution)
 *  [tender.id.unique](tender.id.unique)
+*  [value.distribution](value.distribution)
 *  [value.repetition](value.repetition)
 
 ## Time based
