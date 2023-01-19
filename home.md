@@ -18,7 +18,6 @@
 *  [buyer.repetition](buyer.repetition)
 *  [buyer.name.distribution](buyer.name.distribution)
 *  [supplier.distribution](supplier.distribution) - right now it's a mess :)
-*  [milestone.status.distribution](milestone.status.distribution)
 *  [relatedProcesses.distribution](relatedProcesses.distribution)
 *  [RelatedProcess.identifier.reference](RelatedProcess.identifier.reference)
 *  [RelatedProcess.title.consistent](RelatedProcess.title.consistent)
