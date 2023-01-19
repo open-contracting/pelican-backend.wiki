@@ -6,7 +6,6 @@
 | tender.milestones[].status.coherent | [TenderMilestonesStatusCoherent](TenderMilestonesStatusCoherent) |
 | [tender.procurementMethod.numberOfTenderers.coherent](tender.procurementMethod.numberOfTenderers.coherent) | |
 | [tender.numberOfTenderers.tenderers.consistent](tender.numberOfTenderers.tenderers.consistent) | |
-| [roles.consistent](roles.consistent) | [tender.procuringEntity->roles.consistent](tender.procuringEntity->roles.consistent) <br>[buyer->roles.consistent](buyer->roles.consistent) <br>[contracts[].implementation.transactions[].payer->roles.consistent](contracts[].implementation.transactions[].payer->roles.consistent) <br>[contracts[].implementation.transactions[].payee->roles.consistent](contracts[].implementation.transactions[].payee->roles.consistent) <br>[tender.tenderers[]->roles.consistent](tender.tenderers[]->roles.consistent) <br>[awards[].suppliers[]->roles.consistent](awards[].suppliers[]->roles.consistent) |
 | [contracts[].awardID.reference](contracts[].awardID.reference) | [ContractsAwardReference](ContractsAwardReference) |
 | [dates.coherent](dates.coherent) | [DatesCoherent](DatesCoherent) <br>[documents.dates.coherent](documents.dates.coherent) <br>[milestones.dates.coherent](milestones.dates.coherent) <br>[PeriodCoherent](PeriodCoherent) <br>[amendments.dates.coherent](amendments.dates.coherent) |
 | [tender.value.consistent](tender.value.consistent) | |
