@@ -7,7 +7,6 @@
 | [tender.procurementMethod.numberOfTenderers.coherent](tender.procurementMethod.numberOfTenderers.coherent) | |
 | [tender.numberOfTenderers.tenderers.consistent](tender.numberOfTenderers.tenderers.consistent) | |
 | [contracts[].awardID.reference](contracts[].awardID.reference) | [ContractsAwardReference](ContractsAwardReference) |
-| [dates.coherent](dates.coherent) | [DatesCoherent](DatesCoherent) <br>[documents.dates.coherent](documents.dates.coherent) <br>[milestones.dates.coherent](milestones.dates.coherent) <br>[PeriodCoherent](PeriodCoherent) <br>[amendments.dates.coherent](amendments.dates.coherent) |
 | [tender.value.consistent](tender.value.consistent) | |
 | [contracts.value.consistent](contracts.value.consistent) | [ContractsValueConsistent](ContractsValueConsistent) |
 | [awards.value.consistent](awards.value.consistent) | [AwardsValueConsistent](AwardsValueConsistent) |
