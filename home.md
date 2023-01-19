@@ -7,7 +7,6 @@
 | [contracts[].awardID.reference](contracts[].awardID.reference) | |
 | [tender.value.consistent](tender.value.consistent) | |
 | [contracts.value.consistent](contracts.value.consistent) | |
-| [awards.value.consistent](awards.value.consistent) | |
 | [contracts[].implementation.transactions.value.consistent](contracts[].implementation.transactions.value.consistent) | |
 | [parties.roles.consistent](parties.roles.consistent) | |
 | [Period.durationInDays.consistent](Period.durationInDays.consistent) | [PeriodDurationInDaysConsistent](PeriodDurationInDaysConsistent) |
